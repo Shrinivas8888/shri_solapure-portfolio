@@ -1,5 +1,5 @@
 
-import stackImage from '../assets/about/shri.png';
+const stackImage = "/shri-icon.jpg";
 import nodeIcon from '../assets/about/node.png';
 import reactIcon from '../assets/about/react.png';
 import mongoIcon from '../assets/about/mongodb.png';
